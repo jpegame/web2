@@ -1,6 +1,6 @@
 let listaAlunos = [
-    { id: 0, nome: "Andrey", prontuario: "JC3033872", id_turma: "WEB2", email: "andrey@gmail.com" },
-    { id: 1, nome: "Lucas", prontuario: "JC3923452", id_turma: "WEB2", email: "lucas@gmail.com" },
+    { id: 0, nome: "João", prontuario: "JC3033222", id_turma: "WEB2", email: "joao@gmail.com" },
+    { id: 1, nome: "Vinicius", prontuario: "JC3033122", id_turma: "WEB2", email: "vinicius@gmail.com" },
 ];
 
 const obterAlunos = () => listaAlunos;
